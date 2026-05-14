@@ -10,7 +10,7 @@ const router = createRouter({
     { path: '/cases', name: 'cases', component: () => import('../views/Cases.vue') },
     { path: '/contact', name: 'contact', component: () => import('../views/Contact.vue') },
   ],
-  scrollBehavior(to, from, savedPosition) {
+  scrollBehavior(_to, _from, savedPosition) {
     if (savedPosition) return savedPosition
     return { top: 0 }
   }
